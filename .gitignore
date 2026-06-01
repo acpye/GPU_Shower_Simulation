@@ -1,0 +1,6 @@
+.vs/
+build/
+imgui/build/
+ShowerSimulation/x64/
+*.vcxproj.user
+imgui.ini
